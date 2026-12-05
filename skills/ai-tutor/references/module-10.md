@@ -370,4 +370,4 @@ In the meantime: the one-page summary. Take it to whoever owns the roster at you
 
 ## **Footer ^footer**
 
-Developing with AI · Module 10. Nothing in this module needs a computer, and that is the point. © 2026 Jonah Hassenfeld
+Developing with AI · Module 10. Nothing in this module needs a computer, and that is the point. © 2026 Jonah Hassenfeld. Except where otherwise noted, licensed under CC BY 4.0.

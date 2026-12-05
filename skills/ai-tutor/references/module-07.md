@@ -466,4 +466,4 @@ Then notice what still feels unclear. That part is the most useful thing you cou
 
 ## **Footer ^footer**
 
-Developing with AI · Module 7. Written for macOS; the ideas are identical on Windows but several commands differ. © 2026 Jonah Hassenfeld
+Developing with AI · Module 7. Written for macOS; the ideas are identical on Windows but several commands differ. © 2026 Jonah Hassenfeld. Except where otherwise noted, licensed under CC BY 4.0.

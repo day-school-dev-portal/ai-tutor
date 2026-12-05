@@ -288,4 +288,4 @@ Until you do, keep building on invented names. Module 8's practice sheet is stil
 
 ## **Footer ^footer**
 
-Developing with AI · Module 9. Nothing in this module is legal advice; it names questions for the people at your school who own them. © 2026 Jonah Hassenfeld
+Developing with AI · Module 9. Nothing in this module is legal advice; it names questions for the people at your school who own them. © 2026 Jonah Hassenfeld. Except where otherwise noted, licensed under CC BY 4.0.

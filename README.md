@@ -51,4 +51,13 @@ The hand-written `module-NN-tutor.md` files are edited here, and only here.
 
 ## License
 
-MIT. Take it, change it, use it at your school.
+Two licenses, one for each kind of file.
+
+- **The tutor** (`SKILL.md` and the `module-NN-tutor.md` files) is MIT. Take it, change it,
+  use it at your school. See `LICENSE`.
+- **The modules' text** (`references/module-NN.md`, the website's own words) is
+  &copy; 2026 Jonah Hassenfeld and, except where otherwise noted, licensed under
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Share it and adapt it, with
+  credit. Module 3's shoe lesson is adapted from Math Medic under
+  [CC BY-NC-SA 3.0 US](https://creativecommons.org/licenses/by-nc-sa/3.0/us/) and keeps that
+  license.

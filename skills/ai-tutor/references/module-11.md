@@ -325,4 +325,4 @@ Until then, the honest status of what you built: it is correct, it is yours, and
 
 ## **Footer ^footer**
 
-Developing with AI · Module 11. Every child in this module is invented; the mess is not. © 2026 Jonah Hassenfeld
+Developing with AI · Module 11. Every child in this module is invented; the mess is not. © 2026 Jonah Hassenfeld. Except where otherwise noted, licensed under CC BY 4.0.
