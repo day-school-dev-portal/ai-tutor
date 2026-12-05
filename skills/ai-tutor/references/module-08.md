@@ -615,4 +615,4 @@ In the meantime: whatever you have been putting off because it was too repetitiv
 
 ## **Footer ^footer**
 
-Developing with AI · Module 8. Written for macOS; the ideas are identical on Windows but several commands differ.
+Developing with AI · Module 8. Written for macOS; the ideas are identical on Windows but several commands differ. © 2026 Jonah Hassenfeld

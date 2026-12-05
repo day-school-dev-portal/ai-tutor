@@ -397,4 +397,4 @@ Then notice what still feels unclear. That part is the most useful thing you cou
 
 ## **Footer ^footer**
 
-Developing with AI · Module 3. Written for macOS; the ideas are identical on Windows.
+Developing with AI · Module 3. Written for macOS; the ideas are identical on Windows. © 2026 Jonah Hassenfeld

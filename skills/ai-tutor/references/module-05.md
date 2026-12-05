@@ -496,4 +496,4 @@ Answer it again now, and notice what changed. Then notice what still feels uncle
 
 ## **Footer ^footer**
 
-Developing with AI · Module 5. Written for macOS; the ideas are identical on Windows but several commands differ.
+Developing with AI · Module 5. Written for macOS; the ideas are identical on Windows but several commands differ. © 2026 Jonah Hassenfeld
